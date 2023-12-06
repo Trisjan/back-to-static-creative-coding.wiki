@@ -45,8 +45,11 @@ Voeg dynamische elementen toe, zoals scheuren, breuken of rook, om de kaart een 
 
 Creëer een duistere atmosfeer door gebruik te maken van schaduwen en verduisteringseffecten."
 
+https://nl.pinterest.com/search/pins/?q=angry%20website&rs=typed
+
 
 ## Hippy
-
+https://nl.pinterest.com/search/pins/?q=chique%20card%20website&rs=typed
 
 ## Chique
+https://nl.pinterest.com/search/pins/?q=hippy%20card%20website&rs=typed
