@@ -54,9 +54,12 @@ Onthoud dat het belangrijk is om het thema consistent te houden en ervoor te zor
 
 
 # Ontwerpen
+Ik wil een website gaan creëeren die dark mode heeft met een spotlight pointer. 
 
 
 # Bouwen
+https://dev.to/vanaf1979/create-a-spotlight-effect-with-css-and-javascript-or-gsap-3mp
 
+https://www.youtube.com/watch?v=y6z8MYjZ_J8
 
 # Testen
