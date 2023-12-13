@@ -56,9 +56,18 @@ Onthoud dat het belangrijk is om het thema consistent te houden en ervoor te zor
 # Ontwerpen
 Ik wil een website gaan creëeren die dark mode heeft met een spotlight pointer. 
 
-Inspo:
+## Inspo
 
-<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/0ef81693-7eab-4c72-9ec9-67369fd282d6" width=80%>
+<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/0ef81693-7eab-4c72-9ec9-67369fd282d6" width=70%>
+
+## Design
+Ik heb het volgende gemaakt 
+
+<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/dfc8c673-41f7-41af-92ec-c1e6221b4e31" width=70%>
+
+Nadat de knop is ingeschakeld moet alles donker worden waardoor je met een flashlight kan navigeren.
+
+<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/ec6ba6de-83db-4fe4-ac05-c3271bea6d98" width=70%>
 
 # Bouwen
 https://dev.to/vanaf1979/create-a-spotlight-effect-with-css-and-javascript-or-gsap-3mp
