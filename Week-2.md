@@ -135,3 +135,20 @@ button.addEventListener("click", () => {
     light.classList.toggle("turnoff")
 })
 ```
+
+## Filter over images
+Om de images een andere kleur te geven zoals een pop-art collage heb ik de volgende css toegepast:
+
+``` css
+.popart .layout .above img:last-child {
+    filter: hue-rotate(90deg);
+}
+
+.popart .layout .below img:first-child {
+    filter: hue-rotate(180deg);
+}
+
+.popart .layout .below img:last-child {
+    filter: hue-rotate(270deg);
+}
+```
