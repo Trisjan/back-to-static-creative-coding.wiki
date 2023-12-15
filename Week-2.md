@@ -152,3 +152,24 @@ Om de images een andere kleur te geven zoals een pop-art collage heb ik de volge
     filter: hue-rotate(270deg);
 }
 ```
+
+# Testen
+Ik heb mijn creative coding getest met lighthouse en heb de volgende tests uitgevoerd
+
+## Accessibility
+![image](https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/d0739032-c604-4805-9ce4-c397c6ceee3a)
+
+## Best practices
+![image](https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/39977f15-94fa-4783-bd3e-b4bf9ccbbfee)
+
+Ik kreeg het volgende als error
+
+![image](https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/a16f5678-ae74-4220-94ff-dc255cbcba2f)
+
+Ik ga het fixen door mijn console.log weg te halen.
+
+## Performance
+![image](https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/2b967747-4157-4894-9d84-05996cf1e258)
+
+
+
