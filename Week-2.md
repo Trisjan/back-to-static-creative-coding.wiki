@@ -82,6 +82,3 @@ Tijdens het bouwen heb ik de volgende technieken gebruikt:
 
 
 ## Licht aan en uit doen
-
-
-# Testen
