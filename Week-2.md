@@ -58,20 +58,20 @@ Ik wil een website gaan creëeren die dark mode heeft met een spotlight pointer.
 
 ## Inspo
 
-<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/0ef81693-7eab-4c72-9ec9-67369fd282d6" width=70%>
+<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/0ef81693-7eab-4c72-9ec9-67369fd282d6" width=50%>
 
 ## Design
 Ik heb het volgende gemaakt 
 
-<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/dfc8c673-41f7-41af-92ec-c1e6221b4e31" width=70%>
+<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/dfc8c673-41f7-41af-92ec-c1e6221b4e31" width=50%>
 
 Nadat de knop is ingeschakeld moet alles donker worden waardoor je met een flashlight kan navigeren.
 
-<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/ec6ba6de-83db-4fe4-ac05-c3271bea6d98" width=70%>
+<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/ec6ba6de-83db-4fe4-ac05-c3271bea6d98" width=50%>
 
 Halverwege ben ik geswitcht van ontwerp midden in de bouwfase. Ik kreeg de layout niet te pakken van mijn eerst design dus ik heb het anders gemaakt ivm tijdsnood
 
-![image](https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/a8700bdb-8364-4fb6-813a-d3befdc35942)
+<img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/a8700bdb-8364-4fb6-813a-d3befdc35942" width=50%>
 
 Ik heb wel de zaklamp functie gehouden omdat dat mij een leuke functie lijkt om aan te werken en dat een spooky gevoel geeft.
 
@@ -79,6 +79,59 @@ Ik heb wel de zaklamp functie gehouden omdat dat mij een leuke functie lijkt om 
 Tijdens het bouwen heb ik de volgende technieken gebruikt:
 
 ## Zaklamp functie
+Om een zaklamp functie te kunnen maken moest ik een element maken in html die ik vervolgens over alles heen moest positioneren. Ik heb dus het volgende gedaan:
 
+Onderaan de html heb ik een section aangemaakt die over alles heen gepositioneerd gaat worden
+
+``` html
+<section class="light"></section>
+```
+
+Daarna heb ik hem fixed gemaakt zodat hij altijd in je scherm blijft staan en hem zo hoog en breed gemaakt als de browser. Vervolgens heb ik de background van de section zwart gemaakt om zo de duisternis na te bootsen. In de background property heb ik een circle gradient gemaakt met als positie de variabeles die ik heb benoemd in de javascript. Deze variabeles zijn de `var(--x)` en `var(--y)` en deze berekenen in de javascript de positie van mijn muis. De circle die mijn muis volt heeft een transparantie van 0 dus dat houdt in dat dat gedeelte doorzichtig is van de section waardoor je uiteindelijk de achterkant kan zien AKA de content
+
+``` css
+.light {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: radial-gradient(circle at var(--x) var(--y), transparent 0%, rgba(0,0,0,95) 20%);
+}
+```
+
+In de javascript heb ik een eventlistener die luisterd naar de bewegingen van mijn muis. Hier zet ik bereken ik waardes van de variabeles van --x en --y.
+
+``` javascript
+var pos = document.documentElement;
+pos.addEventListener('mousemove', e => {
+    pos.style.setProperty('--x', e.clientX + 'px')
+    pos.style.setProperty('--y', e.clientY + 'px')
+})
+```
 
 ## Licht aan en uit doen
+Voor het licht aan en uit doen heb ik heel simpel een eventlistener gebruikt en een class die de display van een element op none zet en dat heb ik als volgt gedaan
+
+``` html
+            <section class="button">
+                <img src="assets_spike2/lightbulb_on.png" alt="light">
+                <h2>Click me</h2>
+            </section>
+```
+
+``` css
+.turnoff {
+    display: none;
+}
+```
+
+``` javascript
+const button = document.querySelector(".button")
+const light = document.querySelector(".light")
+
+button.addEventListener("click", () => {
+    light.classList.toggle("turnoff")
+})
+```
