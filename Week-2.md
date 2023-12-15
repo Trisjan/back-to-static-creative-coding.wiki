@@ -69,9 +69,19 @@ Nadat de knop is ingeschakeld moet alles donker worden waardoor je met een flash
 
 <img src="https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/ec6ba6de-83db-4fe4-ac05-c3271bea6d98" width=70%>
 
-# Bouwen
-https://dev.to/vanaf1979/create-a-spotlight-effect-with-css-and-javascript-or-gsap-3mp
+Halverwege ben ik geswitcht van ontwerp midden in de bouwfase. Ik kreeg de layout niet te pakken van mijn eerst design dus ik heb het anders gemaakt ivm tijdsnood
 
-https://www.youtube.com/watch?v=y6z8MYjZ_J8
+![image](https://github.com/Trisjan/back-to-static-creative-coding/assets/74552944/a8700bdb-8364-4fb6-813a-d3befdc35942)
+
+Ik heb wel de zaklamp functie gehouden omdat dat mij een leuke functie lijkt om aan te werken en dat een spooky gevoel geeft.
+
+# Bouwen
+Tijdens het bouwen heb ik de volgende technieken gebruikt:
+
+## Zaklamp functie
+
+
+## Licht aan en uit doen
+
 
 # Testen
