@@ -84,12 +84,14 @@ Ik heb een zaklamp toegevoegd omdat dat een spooky vibe geeft alsof je in een ho
 Onderaan de html heb ik een section aangemaakt die over alles heen gepositioneerd gaat worden
 
 ``` html
-<section class="light"></section>
+    <!-- Section for displaying light (for user interaction) -->
+    <section class="light"></section>
 ```
 
 Daarna heb ik hem fixed gemaakt zodat hij altijd in je scherm blijft staan en hem zo hoog en breed gemaakt als de browser. Vervolgens heb ik de background van de section zwart gemaakt om zo de duisternis na te bootsen. In de background property heb ik een circle gradient gemaakt met als positie de variabeles die ik heb benoemd in de javascript. Deze variabeles zijn de `var(--x)` en `var(--y)` en deze berekenen in de javascript de positie van mijn muis. De circle die mijn muis volt heeft een transparantie van 0 dus dat houdt in dat dat gedeelte doorzichtig is van de section waardoor je uiteindelijk de achterkant kan zien AKA de content
 
 ``` css
+/* Styling for the light overlay */
 .light {
     position: fixed;
     top: 0;
@@ -97,15 +99,20 @@ Daarna heb ik hem fixed gemaakt zodat hij altijd in je scherm blijft staan en he
     width: 100%;
     height: 100%;
     pointer-events: none;
-    background: radial-gradient(circle at var(--x) var(--y), transparent 0%, rgba(0,0,0,95) 20%);
+    /* Background with radial gradient for light effect */
+    background: radial-gradient(circle at var(--x) var(--y), transparent 0%, rgba(0, 0, 0, 0.95) 20%);
 }
 ```
 
 In de javascript heb ik een eventlistener die luisterd naar de bewegingen van mijn muis. Hier zet ik bereken ik waardes van de variabeles van --x en --y.
 
 ``` javascript
+// Get a reference to the root element of the document (html)
 var pos = document.documentElement;
+
+// Add an event listener for mousemove events on the root element
 pos.addEventListener('mousemove', e => {
+    // Set CSS variables '--x' and '--y' based on mouse coordinates
     pos.style.setProperty('--x', e.clientX + 'px')
     pos.style.setProperty('--y', e.clientY + 'px')
 })
@@ -116,22 +123,28 @@ Voor het licht aan en uit doen heb ik heel simpel een eventlistener gebruikt en 
 
 ``` html
             <section class="button">
+                <!-- Image for the button -->
                 <img src="assets_spike2/lightbulb_on.png" alt="light">
+                <!-- Text for the button -->
                 <h2>Click me</h2>
             </section>
 ```
 
 ``` css
+/* CSS class for turning off an element (for javascript interaction) */
 .turnoff {
     display: none;
 }
 ```
 
 ``` javascript
+// Get references to the button, light, and create an audio element
 const button = document.querySelector(".button")
 const light = document.querySelector(".light")
 
+// Add a click event listener to the button
 button.addEventListener("click", () => {
+    // Toggle the 'turnoff' class on the light element
     light.classList.toggle("turnoff")
 })
 ```
@@ -140,6 +153,7 @@ button.addEventListener("click", () => {
 Om de images een andere kleur te geven zoals een pop-art collage heb ik de volgende css toegepast:
 
 ``` css
+/* Styling for specific images within the layout */
 .popart .layout .above img:last-child {
     filter: hue-rotate(90deg);
 }
