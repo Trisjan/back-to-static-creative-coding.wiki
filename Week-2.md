@@ -79,7 +79,7 @@ Ik heb wel de zaklamp functie gehouden omdat dat mij een leuke functie lijkt om 
 Tijdens het bouwen heb ik de volgende technieken gebruikt:
 
 ## Zaklamp functie
-Om een zaklamp functie te kunnen maken moest ik een element maken in html die ik vervolgens over alles heen moest positioneren. Ik heb dus het volgende gedaan:
+Ik heb een zaklamp toegevoegd omdat dat een spooky vibe geeft alsof je in een horror spel door het donker navigeert. Om een zaklamp functie te kunnen maken moest ik een element maken in html die ik vervolgens over alles heen moest positioneren. Ik heb dus het volgende gedaan:
 
 Onderaan de html heb ik een section aangemaakt die over alles heen gepositioneerd gaat worden
 
