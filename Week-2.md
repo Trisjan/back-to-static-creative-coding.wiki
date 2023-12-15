@@ -54,7 +54,7 @@ Onthoud dat het belangrijk is om het thema consistent te houden en ervoor te zor
 
 
 # Ontwerpen
-Ik wil een website gaan creëeren die dark mode heeft met een spotlight pointer. 
+Ik wil een website gaan creëeren die dark mode heeft met een spotlight pointer. De darkmode met spotlight zal een spooky vibe geven en daarnaast zal ik een soort pop-art collage maken.
 
 ## Inspo
 
